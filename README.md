@@ -36,7 +36,7 @@ after demodulation.
  Type your code in New Editor 
  Save the file 
  Execute the code 
- If any Error, correct it in code and execute again 
+ If any Error,correct it in code and execute again 
  Verify the generated waveform using Tabulation and Model Waveform 
 # TABULATION
 
